@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061a38">
+  <meta name="description" content="Cursos, playlists e conteúdos de Automação Industrial — CLP e IHM na prática.">
+  <title>Automação Industrial | Cursos e Novidades</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { background: #061a38; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 18px 12px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background:
+        radial-gradient(ellipse at top, #123d76 0%, #061a38 58%, #020b19 100%);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .menu {
+      position: relative;
+      width: min(100%, 720px);
+      line-height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(0,0,0,.48);
+    }
+    .menu img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .hotspot {
+      position: absolute;
+      left: 2.5%;
+      width: 95%;
+      display: block;
+      border-radius: 28px;
+      background: rgba(255,255,255,0);
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Áreas clicáveis alinhadas às seis faixas da imagem */
+    .playlist       { top: 24.4%; height: 10.5%; }
+    .curso-delta    { top: 35.7%; height: 9.4%; }
+    .curso-fx3u     { top: 45.8%; height: 9.6%; }
+    .curso-rs485    { top: 56.2%; height: 9.9%; }
+    .curso-op320    { top: 66.7%; height: 9.9%; }
+    .novas-aulas    { top: 77.3%; height: 9.8%; }
+
+    .hotspot:focus-visible {
+      outline: 4px solid #fff;
+      outline-offset: -5px;
+      box-shadow: 0 0 0 5px #00baff, 0 0 22px #00baff;
+    }
+    @media (min-width: 900px) {
+      body { padding-top: 28px; padding-bottom: 28px; }
+      .menu { width: min(100%, 680px); }
+    }
+    @media (max-width: 480px) {
+      body { padding: 0; }
+      .menu { width: 100%; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="menu" aria-label="Menu de Automação Industrial">
+    <img src="menu-automacao.webp"
+         alt="Automação Industrial: playlists, cursos CLP e IHM e novas aulas">
+
+    <a class="hotspot playlist"
+       href="https://www.youtube.com/@automacao_de_bancada/playlists"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Abrir playlist de vídeos completos de Automação e Elétrica Industrial"
+       title="Playlist de vídeos completos"></a>
+
+    <a class="hotspot curso-delta"
+       href="https://automacaodebancada.github.io/Programa-o-CLP-Delta-e-IHMs/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Conhecer o curso CLP Delta e IHMs"
+       title="Curso CLP Delta + IHMs"></a>
+
+    <a class="hotspot curso-fx3u"
+       href="https://automacaodebancada.github.io/Programacao-CLP-e-IHM-na-pratica-para-industria/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Conhecer o curso CLP FX3U e IHM Samkoon"
+       title="Curso CLP FX3U + IHM Samkoon"></a>
+
+    <a class="hotspot curso-rs485"
+       href="https://automacaodebancada.github.io/Programa-o-clp-na-rede-rs485-modbus-com-IHMs-inversor/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Conhecer o curso Rede RS485 com CLP FX3U"
+       title="Curso Rede RS485 com CLP FX3U"></a>
+
+    <a class="hotspot curso-op320"
+       href="https://automacaodebancada.github.io/Programa-o-CLP-FX3U-e-IHM-OP320A/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Conhecer o curso CLP FX3U e IHM OP320"
+       title="Curso CLP FX3U + IHM OP320"></a>
+
+    <a class="hotspot novas-aulas"
+       href="https://www.youtube.com/playlist?list=PLCMEbqCWU0SI"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Abrir playlist do YouTube com divulgação das novas aulas"
+       title="Novas aulas de CLP e IHM"></a>
+  </main>
+</body>
+</html>
